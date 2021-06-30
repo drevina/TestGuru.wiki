@@ -1,1 +1,0 @@
-![](file:///C:/Users/AleDre/Downloads/TestGuruRelationships.jpg)
